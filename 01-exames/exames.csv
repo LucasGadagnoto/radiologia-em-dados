@@ -1,0 +1,9 @@
+exame_id,paciente_id,turno,modalidade,espera_min
+E01,P01,manha,RX,10
+E02,P01,manha,TC,20
+E03,P02,manha,TC,15
+E04,P03,manha,TC,55
+E05,P04,manha,RX,10
+E06,P05,tarde,TC,12
+E07,P06,tarde,TC,16
+E08,P06,tarde,RX,
